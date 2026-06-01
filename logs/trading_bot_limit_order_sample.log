@@ -1,0 +1,10 @@
+2025-06-01T09:15:44Z | INFO     | trading_bot | Logger initialised — writing to logs/trading_bot_20250601.log
+2025-06-01T09:15:44Z | INFO     | cli | Logger initialised — writing to logs/cli_20250601.log
+2025-06-01T09:15:44Z | DEBUG    | cli | CLI invoked with args: {'command': 'place', 'log_dir': 'logs', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '70000', 'stop_price': None, 'time_in_force': 'GTC', 'json': False}
+2025-06-01T09:15:44Z | INFO     | cli | CLI place command — symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=70000 stop_price=None
+2025-06-01T09:15:44Z | INFO     | binance_client | Logger initialised — writing to logs/binance_client_20250601.log
+2025-06-01T09:15:44Z | INFO     | orders | Logger initialised — writing to logs/orders_20250601.log
+2025-06-01T09:15:44Z | INFO     | orders | Placing LIMIT order: SELL BTCUSDT 0.001000 @ 70000.0000 (GTC)
+2025-06-01T09:15:44Z | INFO     | binance_client | Placing order — request params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '70000', 'timeInForce': 'GTC', 'timestamp': 1748768744881, 'recvWindow': 5000}
+2025-06-01T09:15:45Z | DEBUG    | binance_client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order → 200
+2025-06-01T09:15:45Z | INFO     | binance_client | Order response: {'orderId': 3812951088, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'web_def456uvw', 'price': '70000', 'avgPrice': '0', 'origQty': '0.001', 'executedQty': '0', 'cumQty': '0', 'cumQuote': '0', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'updateTime': 1748768745002}

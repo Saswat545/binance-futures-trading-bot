@@ -1,0 +1,10 @@
+2025-06-01T09:12:03Z | INFO     | trading_bot | Logger initialised — writing to logs/trading_bot_20250601.log
+2025-06-01T09:12:03Z | INFO     | cli | Logger initialised — writing to logs/cli_20250601.log
+2025-06-01T09:12:03Z | DEBUG    | cli | CLI invoked with args: {'command': 'place', 'log_dir': 'logs', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'time_in_force': 'GTC', 'json': False}
+2025-06-01T09:12:03Z | INFO     | cli | CLI place command — symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stop_price=None
+2025-06-01T09:12:03Z | INFO     | binance_client | Logger initialised — writing to logs/binance_client_20250601.log
+2025-06-01T09:12:03Z | INFO     | orders | Logger initialised — writing to logs/orders_20250601.log
+2025-06-01T09:12:03Z | INFO     | orders | Placing MARKET order: BUY BTCUSDT 0.001000
+2025-06-01T09:12:03Z | INFO     | binance_client | Placing order — request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1748768523412, 'recvWindow': 5000}
+2025-06-01T09:12:04Z | DEBUG    | binance_client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order → 200
+2025-06-01T09:12:04Z | INFO     | binance_client | Order response: {'orderId': 3812947201, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'web_abc123xyz', 'price': '0', 'avgPrice': '67234.50', 'origQty': '0.001', 'executedQty': '0.001', 'cumQty': '0.001', 'cumQuote': '67.2345', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'updateTime': 1748768524318}
